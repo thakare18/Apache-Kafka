@@ -1,6 +1,5 @@
 # Kafka Rider Updates
-
-A small, practical Apache Kafka project that demonstrates an event-driven delivery-tracking flow with Node.js and KafkaJS.
+Practical Apache Kafka project that demonstrates an event-driven delivery-tracking flow with Node.js and KafkaJS.
 
 `producer → rider-updates topic (2 partitions) → consumer group`
 
@@ -78,7 +77,7 @@ src/
 docker-compose.yml
 ```
 
-## Useful GitHub description
+##  description
 
 > Event-driven rider-location update demo built with Apache Kafka, Docker, Node.js, and KafkaJS. Covers partitions, producers, consumers, and consumer groups.
 
