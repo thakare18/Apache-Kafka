@@ -1,0 +1,17 @@
+{
+  "name": "rate-limiting-hinglish",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Token Bucket and Leaky Bucket rate limiting examples using Express.",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
+
